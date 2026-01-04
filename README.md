@@ -7,7 +7,7 @@
 A modern, responsive landing page designed for a custom Telegram bot development service. The project features a cinematic video background, glassmorphism UI effects, and smooth entry animations.
 
 ## 🌟 Live Demo
-### [👉 View Website Here](https://myroslav-kuklyshyn.github.io/Bot-Service-Landing-Page/)
+### [👉 View Website Here](https://myroslav-kuklyshyn.github.io/Bot-Service-Landing/)
 *(Note: Link will work after enabling GitHub Pages)*
 
 ## 🎨 Key Features
